@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.2.0/launcher_app.exe",
+  "sha256": "07045b70edea8676ca06160ac9cdb37f07938fb949faead37f054087eadd8a52",
+  "changelog": "• Added multi-stack PHP & www/htdocs security scanner\n• Added 1-click stack tmp cleaner and port/PID checker\n• Fixed idle auto-lock in Seller PC Dev Mode"
+}
