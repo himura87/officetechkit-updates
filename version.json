@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
-  "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.1.2/launcher_app.exe",
-  "sha256": "ee1833884de249d691880e5ed26545f9b8b572509da66efda09db26e5762f6ba",
-  "changelog": "• Added badge notification for New Updates."
+  "version": "1.1.3",
+  "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.1.1/launcher_app.exe",
+  "sha256": "35f3023108e5743b1674e76e78d7beb1792259d2b1b8595476a28a51e12fd6a9",
+  "changelog": "• Auto delete old files."
 }
