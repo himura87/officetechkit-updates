@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.1.1/launcher_app.exe",
-  "sha256": "28471216d77053f9beac4a8f4f1971205a168a64e4ff0db61cb291f8a56d3e48",
+  "sha256": "5d2266c2a19274039dce23f22fc81827091edfc03b01e9dfd7f598153d377cee",
   "changelog": "• Auto delete old files./• Fixing minor bugs./• OneDir app."
 }
