@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.1.1/launcher_app.exe",
-  "sha256": "96a7fde4f312f2aab41d93d7e7317716af3f985b248b7008952bb109276fe9aa",
+  "sha256": "ab00a3d6152476a4b5806b6054c6230cbe2f0c7a7543236ed08b24e54ccc2a62",
   "changelog": "• Auto delete old files./• Fixing minor bugs."
 }
