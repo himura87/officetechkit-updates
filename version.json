@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "download_url": "https://github.com/himura87/officetechkit-updates/releases/download/v1.1.1/launcher_app.exe",
-  "sha256": "743fec19423131499568732b3b5f33798e57920492490ec6d91e1f413f523611",
+  "sha256": "abd1234483285eba0fb8147e699763f045fa67aa3a85a2df36cae6fecdcdd2af",
   "changelog": "Windows locked out helper update"
 }
